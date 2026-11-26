@@ -5,7 +5,7 @@
 
 ! Description: Remove things pushing slop.
 ! License:  https://codeberg.org/allendema/filtern/LICENSE
-! Version: 04.11.2026
+! Version: 26.11.2026
 ! Homepage: https://codeberg.org/allendema/filtern
 ! Link: https://codeberg.org/allendema/filtern/raw/branch/main/slop_nudges.txt
 
@@ -68,7 +68,7 @@ lobste.rs##div.details > span.tags:has-text(/vibecoding|ai/):upward(1)
 
 ! 2026-07-16
 ! top right slop push
-stackexchange.com,askubuntu.com,stackoverflow.com,superuser.com,serverfault.com####.p16.d-block.s-sidebarwidget--content
+stackexchange.com,askubuntu.com,stackoverflow.com,superuser.com,serverfault.com##.p16.d-block.s-sidebarwidget--content
 
 ! 2026-05-29 https://www.digital-eliteboard.com
 www.digital-eliteboard.com##.debAd-leaderboardWrap
@@ -77,3 +77,10 @@ www.digital-eliteboard.com##.message--debAd.message--post.message
 www.digital-eliteboard.com##.debSeoTldr
 www.digital-eliteboard.com##.debAd-inPostWrap
 www.digital-eliteboard.com##.debSeoCluster--spoke.debSeoCluster
+
+! 2026-11-20
+||igorslab.de$doc,reason="AI - https://www.igorslab.de/en/intel-razor-lake-four-variants-linux-desktop-mobile-models/"
+
+! 2026-11-26
+! search bar suggestions, etc.
+github.com##li > a[href="/copilot"]
