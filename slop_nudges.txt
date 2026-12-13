@@ -5,7 +5,7 @@
 
 ! Description: Remove things pushing slop.
 ! License:  https://codeberg.org/allendema/filtern/LICENSE
-! Version: 26.11.2026
+! Version: 13.12.2026
 ! Homepage: https://codeberg.org/allendema/filtern
 ! Link: https://codeberg.org/allendema/filtern/raw/branch/main/slop_nudges.txt
 
@@ -84,3 +84,8 @@ www.digital-eliteboard.com##.debSeoCluster--spoke.debSeoCluster
 ! 2026-11-26
 ! search bar suggestions, etc.
 github.com##li > a[href="/copilot"]
+! 2026-11-30 https://github.com
+! navbar
+github.com##li > a[href*="https://docs.github.com/en/copilot/"]
+github.com##li > a[href*="https://github.com/features/copilot"]
+github.com##li > a[href*="https://github.com/features/ai"]
