@@ -4,7 +4,7 @@
 
 ! Description: Filters which apply to streaming sites.
 ! Expires: 5 days
-! Version: 23.03.2026
+! Version: 20.12.2026
 ! License:  https://codeberg.org/allendema/filtern/LICENSE
 ! Homepage: https://codeberg.org/allendema/filtern
 ! Link: https://codeberg.org/allendema/filtern/raw/branch/main/streaming.txt
@@ -73,13 +73,21 @@ de2.sportplus.live##.card-banner__row-container
 ! 2022-06-10
 ||vido.*^$popup
 
-! 23.02.2026 https://www.justwatch.com
+! 2026-02-23 https://www.justwatch.com
 www.justwatch.com##.offer-wrapper
 
-! 15.02.2026 https://twitchnosub.com
+! 2026-02-15 https://twitchnosub.com
 ||twitchnosub.com/ad/ad.html$1p,important
 ||twitchnosub.com/ads/$important
 ||twitchnosub.com/metrics/gate
 twitchnosub.com##div[class*="accessGate"]
 !twitchnosub.com##+js(prevent-addEventListener.js(mousemove)
+
+! 2026-12-13 https://punchup.live
+! analytics - sentry
+||punchup.live/api/v*/infra/axiom
+
+! 2026-12-17 https://nebula.tv
+! analytics
+||litix.io
 ! WWWW Streaming !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
