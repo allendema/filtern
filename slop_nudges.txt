@@ -5,7 +5,7 @@
 
 ! Description: Remove things pushing slop.
 ! License:  https://codeberg.org/allendema/filtern/LICENSE
-! Version: 13.12.2026
+! Version: 21.12.2026
 ! Homepage: https://codeberg.org/allendema/filtern
 ! Link: https://codeberg.org/allendema/filtern/raw/branch/main/slop_nudges.txt
 
@@ -42,6 +42,9 @@ restaurantguru.com##.pierre-set.section.clear.content
 www.trustpilot.com##.styles_summaryContainer__XpiRw > div:nth-of-type(1)
 ! 2026-06-01 https://search.restaurantguru.com
 search.restaurantguru.com##.list_section__wrap-ai.list_section__wrap
+! 2026-12-21 https://de.restaurantguru.com
+restaurantguru.com##.sofia-banner
+restaurantguru.com###sofia-widget
 ! Slop Banners and Summaries !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 ! hide title and link while still indicating that something is missing.
