@@ -4,7 +4,7 @@
 
 ! Description: Remove banners, odds, etc. from sport sites.
 ! Expires: 5 days
-! Version: 11.11.2026
+! Version: 27.12.2026
 ! License:  https://codeberg.org/allendema/filtern/LICENSE
 ! Homepage: https://codeberg.org/allendema/filtern
 ! Link: https://codeberg.org/allendema/filtern/raw/branch/main/sports.txt
@@ -76,7 +76,6 @@ flashscore.*##+js(addEventListenerDefuser, onAdblockDetected)
 flashscore.*##+js(addEventListenerDefuser, onRenderAdblock)
 flashscore.*##+js(addEventListenerDefuser, emitAdblockDetected)
 flashscore.*##+js(addEventListenerDefuser, emitRenderAdblockFallback)
-flashscore.*##+js(addEventListenerDefuser, emitRenderAdblockFallback)
 
 ! 2026-11-10 https://www.flashscore.com
 ! https://www.flashscore.com/football/europe/champions-league/
@@ -85,5 +84,12 @@ www.flashscore.com##.outrightTopOdds
 www.flashscore.com##.teamPageOutrightTopOdds
 !www.flashscore.com##.gambling--aboveLivetable
 www.flashscore.com##.gambling
+
+! 2026-11-17
+livescore.*##+js(addEventListenerDefuser, test)
+livescore.*##+js(set-constant, ls.visits, "1")
+livescore.*##+js(set-constant, ls.uiStore, '{"state":{"isBettingAdsDisabled":true}')
+livescore.*##+js(set-local-storage-item, ls.uiStore, '{"state":{"isBettingAdsDisabled":true}')
+||mobile-cfg.lsmedia1.com/external/media/analytics_config
 
 ! Sports !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
