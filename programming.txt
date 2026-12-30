@@ -4,7 +4,7 @@
 
 ! Description: Remove warnings, irrelevant banners, links and remove some cookies.
 ! Expires: 5 days
-! Version: 16.11.2026
+! Version: 30.12.2026
 ! Homepage: https://codeberg.org/allendema/filtern
 ! License:  https://codeberg.org/allendema/filtern/LICENSE
 ! Link: https://codeberg.org/allendema/filtern/raw/branch/main/programming.txt
@@ -37,7 +37,9 @@ github.com##article.my-4.color-bg-default.color-shadow-small.rounded.border:nth-
 ||github.githubassets.com/assets/app/components/search/providers/analytics-overrides/*
 ||github.githubassets.com/assets/packages*dev-logger.*
 
-||githubassets.com/*nalytic*
+! 2026-12-30
+! flaky - unrecoverable error 500 on /issues/*
+!||githubassets.com/*nalytic*
 ||githubassets.com/*dev-logger.*
 
 ! 2025-11-15 https://sourceforge.net
