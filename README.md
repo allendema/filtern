@@ -85,4 +85,4 @@ Open a new issue if something is not working as you expect.
 ## License
 [GNU General Public License v3.0 or later](./LICENSE "GNU General Public License v3.0 or later")  
 SPDX-License-Identifier: GPL-3.0-or-later  
-SPDX-FileCopyrightText: © 2019-2026 Allen Dema  
+SPDX-FileCopyrightText: © 2019-2027 Allen Dema  
